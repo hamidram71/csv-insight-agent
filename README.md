@@ -1,6 +1,13 @@
 # CSV Insight Agent
 
-**English** 
+[![CI](https://github.com/hamidram71/csv-insight-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/hamidram71/csv-insight-agent/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
+![LangGraph](https://img.shields.io/badge/LangGraph-1.2-informational)
+
+> **In short:** ask a business question about a CSV export (for example from an ERP or a shop system)
+> and get a Markdown report with traceable numbers and charts. A person approves the analysis plan
+> before the agent runs it, the raw file never goes to the model, and German Excel exports
+> (semicolons, decimal commas, cp1252) work as they are.
 
 An AI agent that answers business questions about a CSV file. You give it a file and a question. It makes a plan, computes the numbers with pandas, draws charts and writes a Markdown report.
 
